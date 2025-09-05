@@ -1,0 +1,41 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Acme&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/pixel spang logo.png">
+</head>
+<body>
+  <h1>Tic Tac Toe</h1>
+
+  <!-- Scoreboard -->
+  <div class="scoreboard">
+    <p>X Wins: <span id="xWins">0</span></p>
+    <p>O Wins: <span id="oWins">0</span></p>
+    <p>Draws: <span id="draws">0</span></p>
+  </div>
+
+  <div class="container">
+    <div class="cell" data-index="0"></div>
+    <div class="cell" data-index="1"></div>
+    <div class="cell" data-index="2"></div>
+    <div class="cell" data-index="3"></div>
+    <div class="cell" data-index="4"></div>
+    <div class="cell" data-index="5"></div>
+    <div class="cell" data-index="6"></div>
+    <div class="cell" data-index="7"></div>
+    <div class="cell" data-index="8"></div>
+  </div>
+
+  <h2 id="status"></h2>
+  <button id="restart">Restart</button>
+  <button id="themeToggle">🌙 Toggle Theme</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

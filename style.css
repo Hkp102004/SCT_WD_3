@@ -1,0 +1,84 @@
+body {
+  text-align: center;
+  background: #f4f4f9;
+  transition: background 0.3s, color 0.3s;
+  font-family: "Acme", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1 {
+  color: #333;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 5px;
+  margin: 20px auto;
+  width: 310px;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border: 2px solid #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+  cursor: pointer;
+}
+
+.cell:hover {
+  background: #eaeaea;
+}
+
+.winner {
+  background: #90ee90;
+  animation: glow 1s infinite alternate;
+}
+
+@keyframes glow {
+  from { box-shadow: 0 0 5px #00ff00; }
+  to { box-shadow: 0 0 20px #00ff00; }
+}
+
+#status {
+  margin-top: 15px;
+  font-size: 1.2rem;
+}
+
+button {
+  margin: 10px 5px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Scoreboard */
+.scoreboard {
+  margin: 10px 0;
+  font-size: 1.2rem;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 80px;
+}
+
+/* Dark Theme */
+.dark {
+  background: #1a1a1a;
+  color: #f4f4f9;
+}
+
+.dark .cell {
+  background: #333;
+  border: 2px solid #f4f4f9;
+  color: #fff;
+}
+
+.dark .cell:hover {
+  background: #444;
+}
